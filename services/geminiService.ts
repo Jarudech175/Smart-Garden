@@ -1,7 +1,7 @@
 import { GoogleGenAI, Type } from "@google/genai";
 import { SensorData, WeatherForecast, PlantConfig, AIAdvice } from '../types';
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: "AIzaSyBQ06SgQtQ0j4QRsPsoFE2UkhUWEKYYUcA" });
 
 export const getGardenAdvice = async (
   sensor: SensorData,
